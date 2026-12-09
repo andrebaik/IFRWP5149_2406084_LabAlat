@@ -2,5 +2,5 @@
 NIM     : 2406084
 Nama    : Mochamad Vicryandre Nurdin
 hobi    : ngepromt💻
-Pertemuan 8 : CLASS DIAGRAM DESAIN: Peralatan, Peminjaman, dan Pengembalian (LAB), Mahasiswa dan Nilai Mata Kuliah (SIA)
+Pertemuan 9 : COMPONENT DIAGRAM: Sistem Peminjaman Peralatan Lab (LAB) & Sistem Informasi Akademik (SIA)
 ```
